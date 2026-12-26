@@ -23,7 +23,16 @@ _*`VG-AURASTUDIO-002`: hollow gold ring emblem filled into a solid brushed-gold 
 5. **Reproducible inputs**: All input images are copyright-free test assets; zero private user photos are ever published.
 6. **Clear entity identity**: Official web studio lives solely at [vidgenly.com](https://vidgenly.com/ai-product-video-ad).
 
+## Call for Independent Testers (Open Invitation)
+
+All 4 cases above are **first-party** tests by the VidGenly team. We are openly inviting non-VidGenly e-commerce sellers, indie designers, and AI video creators to run their own product photos and publish unfiltered feedback (positive, mixed, or negative).
+
+- **Read the full rules, transparency guarantee & 7-question worksheet**: **[CALL_FOR_TESTERS.md](./CALL_FOR_TESTERS.md)**
+- **Test credit grant**: `50–100` free VidGenly credits (clearly disclosed as non-cash test access) — **zero editorial control, zero pre-publication approval**.
+- **Apply**: via [vidgenly.com/contact](https://vidgenly.com/contact) or by opening a [GitHub Issue](https://github.com/vidgenly/product-video-benchmark/issues).
+
 ## Repository Layout
+- `CALL_FOR_TESTERS.md` — open invitation, editorial-independence rules, 7-question worksheet & independent tester log
 - `benchmarks/` — 4 complete commercial test cases (`input.jpg`, `output.mp4`, `contact-sheet.jpg`, `prompt.txt`, `metadata.json`, `evaluation.md`)
 - `comparisons/comparison-matrix.csv` — machine-readable summary table
 - `methodology/` — testing method, scoring rubric, and known capability boundaries
