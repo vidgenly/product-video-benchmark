@@ -1,0 +1,5 @@
+benchmark_id,category,preset,test_date,resolution,duration_s,render_s,file_size_mb,credits_used,attempts,output_status,audio_mean_db,audio_max_db,text_fidelity,verdict
+VG-ROASTLAB-001,packaging,"Packaging & Label Alive",2026-12-24,720x1280,6.04,70,3.6,10,1,RAW_AI_OUTPUT,-60.9,-45.3,10/10,PASS
+VG-AURASTUDIO-002,poster,"Static Ad / Poster to Video",2026-12-24,720x1280,6.04,55,2.1,10,1,RAW_AI_OUTPUT,-46.3,-25.9,10/10,PASS
+VG-MIDNIGHTPULSE-003,flyer,"Event Flyer / Party Promo",2026-12-24,720x1280,6.04,55,2.8,10,1,RAW_AI_OUTPUT,-18.0,-6.9,10/10,PASS
+VG-SOLIS-004,perfume_boundary_test,"Luxury Tabletop / Splash Ad (1-step I2V boundary)",2026-12-24,720x1280,6.04,40,5.5,10,1,RAW_AI_OUTPUT,-63.4,-33.3,10/10,CONDITIONAL

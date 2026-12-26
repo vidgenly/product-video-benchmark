@@ -1,0 +1,40 @@
+{
+  "benchmark_id": "VG-AURASTUDIO-002",
+  "category": "poster",
+  "preset": "Static Ad / Poster to Video",
+  "test_date": "2026-12-24",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/ai-product-video-ad",
+  "tier": "720p Clean HD",
+  "model_note": "VidGenly production 720p HD route (24fps H.264 + AAC)",
+  "input_file": "input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720x1280",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 55,
+  "file_size_mb": 2.1,
+  "credits_used": 10,
+  "estimated_api_cost_usd": 0.081,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_mean_db": -46.3,
+  "audio_max_db": -25.9,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "PASS",
+  "known_issues": [
+    "The hollow wireframe gold ring emblem subtly filled into a solid brushed-gold disc mid-clip; all text remained sharp."
+  ],
+  "evaluation": {
+    "logo_preserved": "partially_preserved",
+    "shape_preserved": "preserved",
+    "color_preserved": "preserved",
+    "text_score": "10/10",
+    "contour_score": "9.5/10",
+    "details": "All poster copy ('AURA STUDIO', 'BRAND DESIGN', 'WINTER DROP · 20% OFF') and framing lines stay locked pixel-tight; golden dust sweep adds clean agency-grade motion."
+  }
+}

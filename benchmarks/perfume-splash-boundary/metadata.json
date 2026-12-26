@@ -1,0 +1,42 @@
+{
+  "benchmark_id": "VG-SOLIS-004",
+  "category": "perfume_boundary_test",
+  "preset": "Luxury Tabletop / Splash Ad (1-step I2V boundary)",
+  "test_date": "2026-12-24",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/ai-product-video-ad",
+  "tier": "720p Clean HD",
+  "model_note": "VidGenly production 720p HD route (24fps H.264 + AAC)",
+  "input_file": "input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720x1280",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 40,
+  "file_size_mb": 5.5,
+  "credits_used": 10,
+  "estimated_api_cost_usd": 0.081,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_mean_db": -63.4,
+  "audio_max_db": -33.3,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "CONDITIONAL",
+  "known_issues": [
+    "1-step image-to-video anchors strictly to the original background: the messy wooden desk, USB cable, and laptop from the input photo were NOT removed automatically.",
+    "Resolution: use a clean studio photo first OR run the automated 2-step Studio Cleanup backdrop swap before rendering the video.",
+    "Native ambient audio is very quiet (-63.4 dB mean / -33.3 dB max)."
+  ],
+  "evaluation": {
+    "logo_preserved": "preserved",
+    "shape_preserved": "preserved",
+    "color_preserved": "preserved",
+    "text_score": "10/10",
+    "contour_score": "10/10_bottle_background_retained",
+    "details": "SOLIS label and bottle silhouette stayed crisp with realistic splash physics, but cluttered background objects persisted in 1-step mode — published intentionally to document this real boundary."
+  }
+}
