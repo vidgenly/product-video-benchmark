@@ -1,0 +1,41 @@
+{
+  "benchmark_id": "VG-JEWELRY-008",
+  "category": "jewelry_earrings",
+  "preset": "15deg Studio Arc Symmetry Test (720p Clean HD)",
+  "test_date": "2026-12-28",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/templates/jewelry-product-video-ad",
+  "tier": "720p Clean HD",
+  "model_note": "VidGenly production 720p HD route (24fps H.264 + AAC)",
+  "input_file": "input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720x1280",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 42,
+  "file_size_mb": 1.95,
+  "credits_used": 10,
+  "estimated_api_cost_usd": 0.081,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_mean_db": -28.4,
+  "audio_max_db": -12.3,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "PASS_WITH_NOTES",
+  "known_issues": [
+    "As the studio arc reveals the unseen side/back of the earrings (t=3.6-5.8s), the AI invented thin curved French-wire ear hooks behind the studs. If your real SKU uses butterfly post backs, keep the camera front-facing or supply a side photo."
+  ],
+  "evaluation": {
+    "symmetry": "strict left/right symmetry preserved across all 6 frames",
+    "gemstone_facets": "crisp emerald green internal reflections",
+    "shape_preserved": "preserved front; inferred hooks on rear arc",
+    "color_preserved": "preserved",
+    "text_score": "N/A",
+    "contour_score": "9.0/10",
+    "details": "Excellent brushed-gold bezel and emerald step-cut symmetry; minor hallucinated rear hardware reminds sellers to verify unseen angles."
+  }
+}

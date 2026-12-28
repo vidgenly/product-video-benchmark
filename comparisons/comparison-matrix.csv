@@ -6,3 +6,6 @@ VG-SOLIS-004,perfume_boundary_test,"Luxury Tabletop / Splash Ad (1-step I2V boun
 VG-SMARTPHONE-005A,smartphone_fidelity,"Controlled Studio Dolly + 15deg Arc (720p Clean HD)",2026-12-28,720x1280,6.04,45,1.95,10,1,RAW_AI_OUTPUT,-19.3,-5.7,10/10,PASS_WITH_NOTES
 VG-SMARTPHONE-005B,smartphone_fidelity_stress,"Stress Test: 360deg Spin + Hand Pickup (720p Clean HD)",2026-12-28,720x1280,6.04,42,2.87,10,1,RAW_AI_OUTPUT,-17.6,-4.5,4/10,FAIL_ACCURACY_BOUNDARY
 VG-SMARTPHONE-005C,smartphone_fidelity_480p,"Controlled Studio Dolly + 15deg Arc (480p Fast)",2026-12-28,400x736,6.04,39,0.76,5,1,RAW_AI_OUTPUT,-21.3,-6.2,8/10,PASS_DRAFT_ONLY
+VG-JEWELRY-006,jewelry_ring,"Luxury Macro Push-In (720p Clean HD)",2026-12-28,720x1280,6.04,54,5.55,10,1,RAW_AI_OUTPUT,-23.7,-12.2,N/A,PASS
+VG-JEWELRY-007,jewelry_necklace,"Travertine Push-In & 10deg Drift (720p Clean HD)",2026-12-28,720x1280,6.04,48,3.36,10,1,RAW_AI_OUTPUT,-33.5,-19.6,N/A,PASS_WITH_NOTES
+VG-JEWELRY-008,jewelry_earrings,"15deg Studio Arc Symmetry Test (720p Clean HD)",2026-12-28,720x1280,6.04,42,1.95,10,1,RAW_AI_OUTPUT,-28.4,-12.3,N/A,PASS_WITH_NOTES

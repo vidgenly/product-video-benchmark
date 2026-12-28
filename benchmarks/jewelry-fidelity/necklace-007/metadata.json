@@ -1,0 +1,42 @@
+{
+  "benchmark_id": "VG-JEWELRY-007",
+  "category": "jewelry_necklace",
+  "preset": "Travertine Push-In & 10deg Drift (720p Clean HD)",
+  "test_date": "2026-12-28",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/templates/jewelry-product-video-ad",
+  "tier": "720p Clean HD",
+  "model_note": "VidGenly production 720p HD route (24fps H.264 + AAC)",
+  "input_file": "input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720x1280",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 48,
+  "file_size_mb": 3.36,
+  "credits_used": 10,
+  "estimated_api_cost_usd": 0.081,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_mean_db": -33.5,
+  "audio_max_db": -19.6,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "PASS_WITH_NOTES",
+  "known_issues": [
+    "Input image caveat: our synthetic travertine input photo had a slight extra Y-branch on the right-side chain (image-generator returned 503 during retry). The video faithfully anchored that input chain with zero new melting or splits.",
+    "Native audio is quiet ambient room tone (-33.5 dB mean / -19.6 dB max); layer soft music for sound-on social feeds."
+  ],
+  "evaluation": {
+    "engraving_preserved": "sunburst rays razor-sharp across all 6 frames",
+    "chain_continuity": "preserved faithfully from input",
+    "shape_preserved": "preserved",
+    "color_preserved": "preserved",
+    "text_score": "N/A",
+    "contour_score": "9.5/10",
+    "details": "Fine sunburst engraving stayed locked even during tight macro zoom with a warm glint at t=3.6s and smooth sunlight shadow transition."
+  }
+}

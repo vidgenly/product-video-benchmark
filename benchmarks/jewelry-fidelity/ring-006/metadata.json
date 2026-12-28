@@ -1,0 +1,41 @@
+{
+  "benchmark_id": "VG-JEWELRY-006",
+  "category": "jewelry_ring",
+  "preset": "Luxury Macro Push-In (720p Clean HD)",
+  "test_date": "2026-12-28",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/templates/jewelry-product-video-ad",
+  "tier": "720p Clean HD",
+  "model_note": "VidGenly production 720p HD route (24fps H.264 + AAC)",
+  "input_file": "input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720x1280",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 54,
+  "file_size_mb": 5.55,
+  "credits_used": 10,
+  "estimated_api_cost_usd": 0.081,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_mean_db": -23.7,
+  "audio_max_db": -12.2,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "PASS",
+  "known_issues": [
+    "Starburst sparkle flares at t=1.2s, t=3.6s, and t=5.8s lean slightly warm/golden rather than cool white-diamond spectral dispersion."
+  ],
+  "evaluation": {
+    "prongs_preserved": "4/4 locked across all 6 frames",
+    "pave_stones": "crisp with zero melting",
+    "shape_preserved": "preserved",
+    "color_preserved": "preserved",
+    "text_score": "N/A",
+    "contour_score": "10/10",
+    "details": "All 4 claw prongs, triangular gallery struts, pavé melee stones, and dark velvet box texture remained razor-sharp throughout the macro push-in."
+  }
+}

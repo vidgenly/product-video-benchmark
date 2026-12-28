@@ -4,7 +4,7 @@
 
 Every case in this repository ships the **original copyright-free input image**, **exact prompt**, **raw unedited 720p MP4 output (`RAW_AI_OUTPUT`)**, **frame contact sheet**, **measured audio loudness (`dB`)**, and **honest known defects** — including a boundary failure case where cluttered backgrounds persist in 1-step image-to-video mode.
 
-## Benchmark Summary (`benchmark-2027-01` — 7 raw runs across 5 scenarios)
+## Benchmark Summary (`benchmark-2027-01` + Jewelry — 10 raw runs across 6 scenarios)
 
 | ID | Category | Preset / Test | Render Time | Size | Audio (mean / max) | Text Fidelity | Verdict | Folder |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -15,6 +15,9 @@ Every case in this repository ships the **original copyright-free input image**,
 | `VG-SMARTPHONE-005A` | Smartphone | Controlled Dolly + Arc (`720p`, `10 cr`) | `45s` | `1.95 MB` | `-19.3 / -5.7 dB` | `10/10` | **PASS_WITH_NOTES**** | [smartphone-fidelity](./benchmarks/smartphone-fidelity/) |
 | `VG-SMARTPHONE-005B` | Smartphone (stress) | `360°` Spin + Hand Pickup (`720p`, `10 cr`) | `42s` | `2.87 MB` | `-17.6 / -4.5 dB` | `4/10` | **FAIL_BOUNDARY**** | [smartphone-fidelity](./benchmarks/smartphone-fidelity/) |
 | `VG-SMARTPHONE-005C` | Smartphone (`480p`) | Controlled Dolly + Arc (`480p`, `5 cr`) | `39s` | `0.76 MB` | `-21.3 / -6.2 dB` | `8/10` | **PASS_DRAFT_ONLY** | [smartphone-fidelity](./benchmarks/smartphone-fidelity/) |
+| `VG-JEWELRY-006` | Fine Jewelry | Solitaire Diamond Ring (`720p`, `10 cr`) | `54s` | `5.55 MB` | `-23.7 / -12.2 dB` | `N/A` | **PASS** | [jewelry-fidelity](./benchmarks/jewelry-fidelity/) |
+| `VG-JEWELRY-007` | Fine Jewelry | Gold Sunburst Necklace (`720p`, `10 cr`) | `48s` | `3.36 MB` | `-33.5 / -19.6 dB` | `N/A` | **PASS_WITH_NOTES** | [jewelry-fidelity](./benchmarks/jewelry-fidelity/) |
+| `VG-JEWELRY-008` | Fine Jewelry | Emerald Drop Earrings (`720p`, `10 cr`) | `42s` | `1.95 MB` | `-28.4 / -12.3 dB` | `N/A` | **PASS_WITH_NOTES** | [jewelry-fidelity](./benchmarks/jewelry-fidelity/) |
 
 _*`VG-AURASTUDIO-002`: hollow gold ring emblem filled into a solid brushed-gold disc mid-clip; all typography stayed sharp._
 _**`VG-SMARTPHONE-005A/B`: `005A` preserved all 3 lenses & `NOVA X1` text sharply, with brief synthetic cyan lens glow at `t=3.6s` and 2 invented left-edge buttons at `t=4.8–5.8s`; `005B` smoothly invented an entire front screen/wallpaper without a front-photo reference plus floating fingers at `t=2.4s`._
@@ -41,7 +44,7 @@ All 4 cases above are **first-party** tests by the VidGenly team. We are openly 
 
 ## Repository Layout
 - `CALL_FOR_TESTERS.md` — open invitation, editorial-independence rules, 7-question worksheet & independent tester log
-- `benchmarks/` — 5 product scenarios / 7 raw runs (`input.jpg`, `output.mp4`, `contact-sheet.jpg`, `prompt.txt`, `metadata.json`, `evaluation.md`)
+- `benchmarks/` — 6 product scenarios / 10 raw runs (`input.jpg`, `output.mp4`, `contact-sheet.jpg`, `prompt.txt`, `metadata.json`, `evaluation.md`)
 - `comparisons/comparison-matrix.csv` — machine-readable summary table
 - `methodology/` — testing method, scoring rubric, and known capability boundaries
 
