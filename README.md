@@ -4,16 +4,24 @@
 
 Every case in this repository ships the **original copyright-free input image**, **exact prompt**, **raw unedited 720p MP4 output (`RAW_AI_OUTPUT`)**, **frame contact sheet**, **measured audio loudness (`dB`)**, and **honest known defects** — including a boundary failure case where cluttered backgrounds persist in 1-step image-to-video mode.
 
-## Benchmark Summary (`benchmark-2026-12`)
+## Benchmark Summary (`benchmark-2027-01` — 7 raw runs across 5 scenarios)
 
-| ID | Category | Preset | Render Time | Size | Audio (mean / max) | Text Fidelity | Verdict | Folder |
+| ID | Category | Preset / Test | Render Time | Size | Audio (mean / max) | Text Fidelity | Verdict | Folder |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| `VG-ROASTLAB-001` | Packaging | Packaging & Label Alive | `70s` | `3.6 MB` | `-60.9 / -45.3 dB` | `10/10` | **PASS** | [packaging-coffee](./benchmarks/packaging-coffee/) |
-| `VG-AURASTUDIO-002` | Poster | Static Ad / Poster to Video | `55s` | `2.1 MB` | `-46.3 / -25.9 dB` | `10/10` | **PASS*** | [static-poster](./benchmarks/static-poster/) |
-| `VG-MIDNIGHTPULSE-003` | Flyer | Event Flyer / Party Promo | `55s` | `2.8 MB` | `-18.0 / -6.9 dB` | `10/10` | **PASS** | [event-flyer](./benchmarks/event-flyer/) |
-| `VG-SOLIS-004` | Perfume (boundary) | Luxury Splash (1-step I2V) | `40s` | `5.5 MB` | `-63.4 / -33.3 dB` | `10/10` | **CONDITIONAL** | [perfume-splash-boundary](./benchmarks/perfume-splash-boundary/) |
+| `VG-ROASTLAB-001` | Packaging | Packaging & Label Alive (`720p`, `10 cr`) | `70s` | `3.6 MB` | `-60.9 / -45.3 dB` | `10/10` | **PASS** | [packaging-coffee](./benchmarks/packaging-coffee/) |
+| `VG-AURASTUDIO-002` | Poster | Static Ad / Poster to Video (`720p`, `10 cr`) | `55s` | `2.1 MB` | `-46.3 / -25.9 dB` | `10/10` | **PASS*** | [static-poster](./benchmarks/static-poster/) |
+| `VG-MIDNIGHTPULSE-003` | Flyer | Event Flyer / Party Promo (`720p`, `10 cr`) | `55s` | `2.8 MB` | `-18.0 / -6.9 dB` | `10/10` | **PASS** | [event-flyer](./benchmarks/event-flyer/) |
+| `VG-SOLIS-004` | Perfume (boundary) | Luxury Splash (1-step I2V, `720p`, `10 cr`) | `40s` | `5.5 MB` | `-63.4 / -33.3 dB` | `10/10` | **CONDITIONAL** | [perfume-splash-boundary](./benchmarks/perfume-splash-boundary/) |
+| `VG-SMARTPHONE-005A` | Smartphone | Controlled Dolly + Arc (`720p`, `10 cr`) | `45s` | `1.95 MB` | `-19.3 / -5.7 dB` | `10/10` | **PASS_WITH_NOTES**** | [smartphone-fidelity](./benchmarks/smartphone-fidelity/) |
+| `VG-SMARTPHONE-005B` | Smartphone (stress) | `360°` Spin + Hand Pickup (`720p`, `10 cr`) | `42s` | `2.87 MB` | `-17.6 / -4.5 dB` | `4/10` | **FAIL_BOUNDARY**** | [smartphone-fidelity](./benchmarks/smartphone-fidelity/) |
+| `VG-SMARTPHONE-005C` | Smartphone (`480p`) | Controlled Dolly + Arc (`480p`, `5 cr`) | `39s` | `0.76 MB` | `-21.3 / -6.2 dB` | `8/10` | **PASS_DRAFT_ONLY** | [smartphone-fidelity](./benchmarks/smartphone-fidelity/) |
 
 _*`VG-AURASTUDIO-002`: hollow gold ring emblem filled into a solid brushed-gold disc mid-clip; all typography stayed sharp._
+_**`VG-SMARTPHONE-005A/B`: `005A` preserved all 3 lenses & `NOVA X1` text sharply, with brief synthetic cyan lens glow at `t=3.6s` and 2 invented left-edge buttons at `t=4.8–5.8s`; `005B` smoothly invented an entire front screen/wallpaper without a front-photo reference plus floating fingers at `t=2.4s`._
+
+## Video Walkthroughs
+- **Ep10 (4 Real Product Photos Into AI Video Ads)**: https://www.youtube.com/watch?v=p1RKLA2Omro
+- **Official Comparison Guide (1st-party lab + official docs)**: https://vidgenly.com/guides/best-ai-product-video-generator
 
 ## 6 Transparency Principles
 1. **No cherry-picked edits**: Every video is tagged `RAW_AI_OUTPUT` (no cuts, upscaling, or audio dubbing).
@@ -33,7 +41,7 @@ All 4 cases above are **first-party** tests by the VidGenly team. We are openly 
 
 ## Repository Layout
 - `CALL_FOR_TESTERS.md` — open invitation, editorial-independence rules, 7-question worksheet & independent tester log
-- `benchmarks/` — 4 complete commercial test cases (`input.jpg`, `output.mp4`, `contact-sheet.jpg`, `prompt.txt`, `metadata.json`, `evaluation.md`)
+- `benchmarks/` — 5 product scenarios / 7 raw runs (`input.jpg`, `output.mp4`, `contact-sheet.jpg`, `prompt.txt`, `metadata.json`, `evaluation.md`)
 - `comparisons/comparison-matrix.csv` — machine-readable summary table
 - `methodology/` — testing method, scoring rubric, and known capability boundaries
 

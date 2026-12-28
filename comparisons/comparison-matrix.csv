@@ -3,3 +3,6 @@ VG-ROASTLAB-001,packaging,"Packaging & Label Alive",2026-12-24,720x1280,6.04,70,
 VG-AURASTUDIO-002,poster,"Static Ad / Poster to Video",2026-12-24,720x1280,6.04,55,2.1,10,1,RAW_AI_OUTPUT,-46.3,-25.9,10/10,PASS
 VG-MIDNIGHTPULSE-003,flyer,"Event Flyer / Party Promo",2026-12-24,720x1280,6.04,55,2.8,10,1,RAW_AI_OUTPUT,-18.0,-6.9,10/10,PASS
 VG-SOLIS-004,perfume_boundary_test,"Luxury Tabletop / Splash Ad (1-step I2V boundary)",2026-12-24,720x1280,6.04,40,5.5,10,1,RAW_AI_OUTPUT,-63.4,-33.3,10/10,CONDITIONAL
+VG-SMARTPHONE-005A,smartphone_fidelity,"Controlled Studio Dolly + 15deg Arc (720p Clean HD)",2026-12-28,720x1280,6.04,45,1.95,10,1,RAW_AI_OUTPUT,-19.3,-5.7,10/10,PASS_WITH_NOTES
+VG-SMARTPHONE-005B,smartphone_fidelity_stress,"Stress Test: 360deg Spin + Hand Pickup (720p Clean HD)",2026-12-28,720x1280,6.04,42,2.87,10,1,RAW_AI_OUTPUT,-17.6,-4.5,4/10,FAIL_ACCURACY_BOUNDARY
+VG-SMARTPHONE-005C,smartphone_fidelity_480p,"Controlled Studio Dolly + 15deg Arc (480p Fast)",2026-12-28,400x736,6.04,39,0.76,5,1,RAW_AI_OUTPUT,-21.3,-6.2,8/10,PASS_DRAFT_ONLY

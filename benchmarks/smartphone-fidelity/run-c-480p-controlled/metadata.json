@@ -1,0 +1,52 @@
+{
+  "benchmark_id": "VG-SMARTPHONE-005C",
+  "category": "smartphone_fidelity_480p",
+  "preset": "Controlled Studio Dolly + 15deg Arc (480p Fast)",
+  "test_date": "2026-12-28",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/ai-product-video-ad",
+  "job_id": "j55a9deb00ecb3993e8",
+  "tier": "480p Fast",
+  "model_note": "VidGenly production 480p Fast route (24fps H.264 + AAC)",
+  "input_file": "../input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "400x736",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 39,
+  "file_size_mb": 0.76,
+  "credits_used": 5,
+  "estimated_api_cost_usd": 0.054,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_mean_db": -21.3,
+  "audio_max_db": -6.2,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "PASS_DRAFT_ONLY",
+  "known_issues": [
+    "At 400x736 (3.1x fewer pixels than 720x1280), engraved 'NOVA X1' lettering and metallic bevel edges soften noticeably when zoomed or viewed full-screen.",
+    "Synthetic cyan/white glowing LED lens rings appear at t=2.4s and persist across 4 of 6 frames (t=2.4-5.8s), stronger than in Run A 720p.",
+    "2 small invented buttons appear on the opposite left edge at t=4.8-5.8s."
+  ],
+  "smartphone_fidelity_checklist": {
+    "camera_count": "PASS - 3 lenses + 1 flash + 1 LiDAR dot preserved across all 6 frames.",
+    "camera_geometry": "PARTIAL - layout intact, but bright glowing ring artifact persists from t=2.4s to t=5.8s.",
+    "brand_logo_nova_x1": "PARTIAL - spelling remains accurate, but edges visibly soften vs Run A 720p.",
+    "body_frame_geometry": "PASS - rigid titanium slab with no bending.",
+    "color_consistency": "PARTIAL - cool blue tint spreads across the camera island during the persistent glow.",
+    "side_buttons": "DEFECT - opposite left-edge buttons appear at t=4.8-5.8s.",
+    "screen_bezel_artifacts": "PASS - clean studio background, no limbs or clutter."
+  },
+  "evaluation": {
+    "logo_preserved": "softened_but_legible",
+    "shape_preserved": "preserved",
+    "color_preserved": "minor_shift",
+    "text_score": "8/10",
+    "contour_score": "8/10",
+    "details": "Useful for cheap prompt/motion drafts (5 credits, $0.054 est. API), but 720p Clean HD (Run A) delivers markedly sharper engraved wordmark and metallic lens-ring detail for paid ads."
+  }
+}

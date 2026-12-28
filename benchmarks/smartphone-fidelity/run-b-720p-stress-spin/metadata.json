@@ -1,0 +1,53 @@
+{
+  "benchmark_id": "VG-SMARTPHONE-005B",
+  "category": "smartphone_fidelity_stress",
+  "preset": "Stress Test: 360deg Spin + Hand Pickup (720p Clean HD)",
+  "test_date": "2026-12-28",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/ai-product-video-ad",
+  "job_id": "j97f957ebca9c8a9060",
+  "tier": "720p Clean HD",
+  "model_note": "VidGenly production 720p HD route (24fps H.264 + AAC)",
+  "input_file": "../input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720x1280",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 42,
+  "file_size_mb": 2.87,
+  "credits_used": 10,
+  "estimated_api_cost_usd": 0.081,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_max_db": -4.5,
+  "audio_mean_db": -17.6,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "FAIL_ACCURACY_BOUNDARY",
+  "known_issues": [
+    "No front-screen reference photo was provided, so after flipping 180 degrees the AI invented a completely fictional glowing purple-bubble screen and centered hole-punch camera.",
+    "At t=2.4s floating fingertips enter from the right before awkwardly gripping the thin phone edge-on at t=3.6s.",
+    "Side button placement and bottom bezel detail shift between t=2.4s, t=3.6s, and t=4.8s; by t=5.8s the slate plinth and NOVA X1 back branding are completely gone.",
+    "Visually looks like a glossy stock clip at first glance, making it a dangerous e-commerce accuracy trap when selling real hardware."
+  ],
+  "smartphone_fidelity_checklist": {
+    "camera_count": "PARTIAL - 3 lenses intact at t=0.1-1.2s, then completely rotated out of view from t=2.4-5.8s.",
+    "camera_geometry": "N/A_HIDDEN - unseen after 180-degree flip.",
+    "brand_logo_nova_x1": "DEFECT - compresses/dims sharply at t=1.2s and disappears once flipped.",
+    "body_frame_geometry": "PARTIAL - phone frame flips cleanly, but bottom bezel ports shift and plinth exits frame.",
+    "color_consistency": "PARTIAL - neon magenta/purple reflections tint the dark titanium heavily during spin.",
+    "side_buttons": "DEFECT - right-to-left flip is initially plausible at t=2.4s, then button geometry shifts/simplifies under the hand at t=3.6-4.8s.",
+    "screen_bezel_artifacts": "FAIL - entire unseen front display/wallpaper invented without input photo; floating hand entry at t=2.4s."
+  },
+  "evaluation": {
+    "logo_preserved": "lost_on_flip",
+    "shape_preserved": "partial",
+    "color_preserved": "shifted_by_neon",
+    "text_score": "4/10",
+    "contour_score": "6/10",
+    "details": "Intentionally published failure/boundary test proving why single-photo I2V should NOT be asked to spin 360 degrees or add hands picking up hardware without multi-angle reference images."
+  }
+}

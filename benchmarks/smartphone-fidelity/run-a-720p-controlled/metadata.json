@@ -1,0 +1,52 @@
+{
+  "benchmark_id": "VG-SMARTPHONE-005A",
+  "category": "smartphone_fidelity",
+  "preset": "Controlled Studio Dolly + 15deg Arc (720p Clean HD)",
+  "test_date": "2026-12-28",
+  "tool": "VidGenly",
+  "tool_url": "https://vidgenly.com/ai-product-video-ad",
+  "job_id": "j89b90740fbc23b2de3",
+  "tier": "720p Clean HD",
+  "model_note": "VidGenly production 720p HD route (24fps H.264 + AAC)",
+  "input_file": "../input.jpg",
+  "prompt_file": "prompt.txt",
+  "output_file": "output.mp4",
+  "contact_sheet_file": "contact-sheet.jpg",
+  "aspect_ratio": "9:16",
+  "resolution": "720x1280",
+  "duration_seconds": 6.04,
+  "render_time_seconds": 45,
+  "file_size_mb": 1.95,
+  "credits_used": 10,
+  "estimated_api_cost_usd": 0.081,
+  "attempts": 1,
+  "output_status": "RAW_AI_OUTPUT",
+  "post_processing": [],
+  "audio_source": "Native",
+  "audio_mean_db": -19.3,
+  "audio_max_db": -5.7,
+  "commercial_use": "Paid packs/plans grant commercial rights (https://vidgenly.com/terms)",
+  "verdict": "PASS_WITH_NOTES",
+  "known_issues": [
+    "Prompt asked for subtle cool rim light across the camera rings, but around t=3.6s the model rendered bright synthetic cyan LED glow halos around all 3 lenses before fading by t=4.8s.",
+    "Camera arc exceeded the requested 15 degrees, sweeping from right 3/4 view to left 3/4 view.",
+    "When the left edge rotates into view at t=4.8-5.8s, the model invented 2 extra side buttons on the opposite edge (input photo has 3 buttons only on the viewer's right edge)."
+  ],
+  "smartphone_fidelity_checklist": {
+    "camera_count": "PASS - 3 distinct dark lenses + 1 flash + 1 LiDAR dot preserved across all 6 sampled frames.",
+    "camera_geometry": "PARTIAL - triangular layout stayed locked, but synthetic cyan ring glow appeared briefly at t=3.6s.",
+    "brand_logo_nova_x1": "PASS - engraved 'NOVA X1' stayed sharp, centered, and accurately spelled in all 6 frames.",
+    "body_frame_geometry": "PASS - titanium slab stayed rigid with zero warping or bending.",
+    "color_consistency": "PARTIAL - titanium cooled/darkened slightly at t=2.4-3.6s during the cyan rim-light sweep.",
+    "side_buttons": "DEFECT - right-edge buttons stayed accurate early, but 2 buttons were invented on the opposite left edge at t=4.8-5.8s.",
+    "screen_bezel_artifacts": "PASS - zero hand/background artifacts; only brief synthetic cyan lens glow at t=3.6s."
+  },
+  "evaluation": {
+    "logo_preserved": "preserved",
+    "shape_preserved": "preserved",
+    "color_preserved": "minor_shift",
+    "text_score": "10/10",
+    "contour_score": "8.5/10",
+    "details": "5 of 7 hardware checkpoints passed cleanly; honest defects logged on over-literal cyan lens-ring glow, wider-than-requested camera arc, and invented opposite-edge buttons at t=4.8-5.8s."
+  }
+}
